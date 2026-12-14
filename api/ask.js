@@ -82,7 +82,7 @@ module.exports = async (req, res) => {
       res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
       res.statusCode = 204; return res.end();
     }
-    const key = process.env.GEMINI_API_KEY;
+    const key = (process.env.GEMINI_API_KEY || '').trim();
     if (!key) return send(res, 503, { error: 'AI is not set up yet. Add GEMINI_API_KEY in Vercel settings.' });
 
     const url = new URL(req.url, 'http://x');
@@ -96,7 +96,7 @@ module.exports = async (req, res) => {
     const lang = LANG_NAME[b.lang] ? b.lang : 'en';
     const ctx = contextText({ place: b.place ? String(b.place).slice(0, 120) : null,
       lat: Number(b.lat), lon: Number(b.lon), risk: b.risk });
-    const model = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+    const model = (process.env.GEMINI_MODEL || '').trim() || 'gemini-flash-latest';
     const req1 = {
       systemInstruction: { parts: [{ text: systemPrompt(lang) }] },
       contents: [{ role: 'user', parts: [{ text: ctx + 'Question: ' + question }] }],
