@@ -13,16 +13,16 @@ const FONT = ['Noto Sans Regular'];
 const FONT_BOLD = ['Noto Sans Bold'];
 
 export const C = {
-  outside: '#EEF2F8',
+  outside: '#EEF3F6',
   land: '#FFFFFF',
-  water: '#CFE7FF',
-  river: '#4DB2FF',
-  riverGlow: '#A9D8FF',
+  water: '#CDEBF5',
+  river: '#38BDF8',
+  riverGlow: '#A5E3F7',
   road: '#E3E8F1',
   roadMain: '#D3DBE8',
   building: '#EDF1F7',
   green: '#F1F7F2',
-  cobalt: '#2540F0',
+  cobalt: '#0F6E8C',
   label: '#5A6478',
 };
 
