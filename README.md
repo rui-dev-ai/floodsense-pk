@@ -111,6 +111,4 @@ Start with [docs/PLAN.md](docs/PLAN.md), then read your own part in `docs/parts/
 | Vercel | Hosting + API | Free tier |
 
 ## Credits
-**FloodSense PK v2 was built by Syed Ruidar Ali Shah and Muhammad Anus Manan Raja.**
-
-FloodSense PK v2 builds on **Khabardar** by Team Puchkebataya (Ibrahim, Hasib, Zarrar, Abdullah), 1st place at the Capital Youth Expo 2026 Innovation Sprint. The v1 core logic was written Nov 25-28, 2026; the v2 features above were added in December 2026.
+**FloodSense PK  was built by Syed Ruidar Ali Shah and Muhammad Anus Manan Raja.**
