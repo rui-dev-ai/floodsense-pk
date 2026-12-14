@@ -6,7 +6,7 @@ FloodSense PK tells one family whether **their own house** is at risk of floodin
 
 > v2 of **Khabardar** (1st place, CYE 2026 Innovation Sprint). See [What's new in v2](#whats-new-in-v2).
 
-**Live app:** https://YOUR-PROJECT.vercel.app  ·  **Download the app:** https://YOUR-PROJECT.vercel.app/download  ·  **2022 demo:** add `?demo=1`
+**Live app:** https://floodsense-pk.vercel.app  ·  **Download the app:** https://floodsense-pk.vercel.app/download  ·  **2022 demo:** add `?demo=1`
 
 ## What it does
 1. **Search or move the pin, tap "Safe here?"**: anywhere in Pakistan you get Safe / Watch / Warning / Danger for the next 7 days, from three checks:
