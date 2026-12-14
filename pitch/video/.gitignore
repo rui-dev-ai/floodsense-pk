@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/clips/*.webm
+public/real/src/
+public/clips/*.json

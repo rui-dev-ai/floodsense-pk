@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "FloodSense PK: flood warnings for your house",
+  "short_name": "FloodSense PK",
+  "description": "House-level flood warnings for Pakistan: river, rain and flash-flood risk for the next 7 days, the nearest safe place with a walking route, voice alerts in Urdu, Sindhi, Punjabi, Pashto and English, and live AI answers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF2F8",
+  "theme_color": "#2540F0",
+  "lang": "en",
+  "categories": ["weather", "utilities", "navigation"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

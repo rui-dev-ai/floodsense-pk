@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download FloodSense PK</title>
+  <meta name="description" content="Download the FloodSense PK app for Android, or install it from your browser on any phone." />
+  <meta name="theme-color" content="#2540F0" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="dl">
+    <header class="dl-top">
+      <a href="/" class="dl-brand"><img src="/icons/icon-192.png" alt="" width="40" height="40" /> FloodSense <span>PK</span></a>
+      <a href="/" class="dl-open">Open web app</a>
+    </header>
+
+    <section class="dl-hero">
+      <div>
+        <p class="dl-ur">سیلاب سے خبردار</p>
+        <h1>Flood warnings for <em>your house</em>, in your pocket.</h1>
+        <p class="dl-lead">7-day river, rain and flash-flood risk for any spot in Pakistan, the nearest safe place with a walking route, voice alerts in 5 languages and live AI answers. Free, no sign-up.</p>
+        <div class="dl-buttons">
+          <a id="apk" class="dl-btn primary" href="#">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+            <span><small>Android</small>Download APK</span>
+          </a>
+          <button id="install" class="dl-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            <span><small>Any phone</small>Install from browser</span>
+          </button>
+        </div>
+        <p class="dl-meta" id="apk-meta">Version 2.0 · about 3 MB · Android 8+</p>
+      </div>
+      <figure class="dl-qr">
+        <canvas id="qr" width="220" height="220" aria-label="QR code to open this page on your phone"></canvas>
+        <figcaption>Scan with your phone camera</figcaption>
+      </figure>
+    </section>
+
+    <section class="dl-steps">
+      <article>
+        <h2>Install the Android APK</h2>
+        <ol>
+          <li>Tap <b>Download APK</b> and open the file.</li>
+          <li>If Android asks, allow <b>Install unknown apps</b> for your browser. (We're not on the Play Store yet.)</li>
+          <li>Tap <b>Install</b>, then open <b>FloodSense PK</b>.</li>
+        </ol>
+      </article>
+      <article>
+        <h2>Install from the browser (Android or iPhone)</h2>
+        <ol>
+          <li><b>Android (Chrome):</b> open the web app, tap the ⋮ menu, then <b>Install app</b>.</li>
+          <li><b>iPhone (Safari):</b> open the web app, tap <b>Share</b>, then <b>Add to Home Screen</b>.</li>
+          <li>It opens full screen like a normal app and keeps voice notes for offline use.</li>
+        </ol>
+      </article>
+      <article>
+        <h2>What's inside</h2>
+        <ul>
+          <li>Safe / Watch / Warning / Danger for the next 7 days, for any spot in Pakistan</li>
+          <li>House-by-house risk for 44,000 buildings in Nowshera, Charsadda and Dadu</li>
+          <li>Nearest safe place: higher school, hospital or mosque, with a walking route</li>
+          <li>Search 40+ cities: Islamabad, Karachi, Lahore, Multan, Swabi, Peshawar and any village</li>
+          <li>Ask FloodSense AI: live alerts and news with Google Search</li>
+          <li>Voice warnings in Urdu, Sindhi, Punjabi, Pashto and English</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="dl-foot">
+      FloodSense PK v2 · builds on Khabardar (1st place, CYE 2026 Innovation Sprint) · open data from GloFAS, ECMWF, Google Open Buildings, UNOSAT and OpenStreetMap.
+      In an emergency call <b>Rescue 1122</b>.
+    </footer>
+  </main>
+  <script type="module" src="/src/download/download.js"></script>
+</body>
+</html>

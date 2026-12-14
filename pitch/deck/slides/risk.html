@@ -1,0 +1,28 @@
+<section id="risk" class="dark">
+<p class="label">The risk score</p>
+<h2 class="title">How we score a house</h2>
+<p class="formula in" style="--i:0">house score <b>=</b> river severity <b>×</b> exposure <b>×</b> 100</p>
+<div class="risk in" style="--i:1">
+<div>
+<p class="col-head">River severity</p>
+<p class="col-sub">This week’s forecast against the river’s own history (1997 to 2021)</p>
+<ul class="rows">
+<li><span class="name"><i class="dot safe"></i>Safe</span><span class="val">below its 90th percentile</span></li>
+<li><span class="name"><i class="dot watch"></i>Watch</span><span class="val">90th to 99th percentile</span></li>
+<li><span class="name"><i class="dot warning"></i>Warning</span><span class="val">above its 99th percentile</span></li>
+<li><span class="name"><i class="dot danger"></i>Danger</span><span class="val">90% of its 2022 peak or more</span></li>
+</ul>
+</div>
+<div>
+<p class="col-head">House exposure, 0 to 1</p>
+<p class="col-sub">From the house’s own data</p>
+<ul class="rows weights">
+<li><span class="name">Height above the river</span><span class="val">50%</span></li>
+<li><span class="name">Distance to the river</span><span class="val">30%</span></li>
+<li><span class="name">Flooded in 2022</span><span class="val">20%</span></li>
+</ul>
+<p class="bands">Score 25+ watch · 50+ warning · 75+ danger</p>
+</div>
+</div>
+<aside>Judges will ask this, so here it is plainly. First, how bad is the river? We take this week's forecast and compare it with the same river's own history from 1997 to 2021. Above its normal 90 percent level is Watch, above 99 percent is Warning, and 90 percent of the 2022 peak or more is Danger. Second, how exposed is this house? Half of it is how low the house sits above the river, 30 percent how close it is, and 20 percent whether it flooded in 2022. Multiply the two and you get a score from 0 to 100: 25 and up is watch, 50 warning, 75 danger. So when the river rises, the low house by the bank turns red first. Honest limits: the 50, 30, 20 weights are our choice, checked against 2022, not fitted on many floods; and GloFAS covers major rivers only, not flash floods or city drains.</aside>
+</section>
