@@ -4,7 +4,7 @@
 
 FloodSense PK tells one family whether **their own house** is at risk of flooding in the next 7 days, why, and **where to go**: on a simple map, in a voice note in their own language, with live AI answers for anything the map can't cover.
 
-> v2 of **Khabardar** (1st place, CYE 2026 Innovation Sprint). See [What's new in v2](#whats-new-in-v2).
+>  See [What's new in v2](#whats-new-in-v2).
 
 **Live app:** https://floodsense-pk.vercel.app  ·  **Download the app:** https://floodsense-pk.vercel.app/download  ·  **2022 demo:** add `?demo=1`
 
