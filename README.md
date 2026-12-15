@@ -377,8 +377,6 @@ No. Open [floodsense-pk.vercel.app](https://floodsense-pk.vercel.app) in any pho
 
 **FloodSense PK v2 was built by Syed Ruidar Ali Shah and Muhammad Anus Manan Raja.**
 
-**Based on Khabardar (v1)** by Team Puchkebataya (Ibrahim, Hasib, Zarrar, Abdullah), 1st place at the Capital Youth Expo 2026 Innovation Sprint. The v1 core (risk engine, house data and voice alerts) was built on 25–28 Nov 2026. The v2 features listed above were added in December 2026.
-
 <div align="center">
 
 **🌊 Know before the water comes. 🌊**
