@@ -19,8 +19,7 @@
 ![Cost](https://img.shields.io/badge/Running%20cost-%240-22C55E)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-F5C518)](LICENSE)
-![Built with Kiro](https://img.shields.io/badge/Built%20with-Kiro-7B3FE4)
-![MLH](https://img.shields.io/badge/MLH-Hackathon-265A8F?logo=majorleaguehacking&logoColor=white)
+
 
 **Built by Syed Ruidar Ali Shah · Muhammad Anus Manan Raja**
 
