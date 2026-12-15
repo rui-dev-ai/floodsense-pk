@@ -26,29 +26,9 @@
 
 </div>
 
----
 
-## 📑 Contents
-- [The problem](#-the-problem)
-- [Our answer](#-our-answer)
-- [Features](#-features)
-- [What's new in v2](#-whats-new-in-v2)
-- [How it works](#%EF%B8%8F-how-it-works)
-- [The risk engine](#-the-risk-engine)
-- [Does it work? Validation on the 2022 floods](#-does-it-work-validation-on-the-2022-floods)
-- [Tech stack](#%EF%B8%8F-tech-stack)
-- [Run locally](#-run-locally)
-- [Deploy](#-deploy)
-- [Project structure](#-project-structure)
-- [Security and privacy](#-security-and-privacy)
-- [Honest limits](#%EF%B8%8F-honest-limits)
-- [Roadmap](#%EF%B8%8F-roadmap)
-- [FAQ](#-faq)
-- [Data, APIs and licences](#-data-apis-and-licences)
-- [License](#-license)
-- [Team and credits](#-team-and-credits)
 
----
+
 
 ## 🚨 The problem
 
