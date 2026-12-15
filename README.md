@@ -18,12 +18,37 @@
 ![Languages](https://img.shields.io/badge/Languages-Urdu%20%C2%B7%20Sindhi%20%C2%B7%20Punjabi%20%C2%B7%20Pashto%20%C2%B7%20English-0E7C86)
 ![Cost](https://img.shields.io/badge/Running%20cost-%240-22C55E)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-F5C518)](LICENSE)
+![Built with Kiro](https://img.shields.io/badge/Built%20with-Kiro-7B3FE4)
+![MLH](https://img.shields.io/badge/MLH-Hackathon-265A8F?logo=majorleaguehacking&logoColor=white)
+
 **Built by Syed Ruidar Ali Shah · Muhammad Anus Manan Raja**
 
 </div>
 
 ---
 
+## 📑 Contents
+- [The problem](#-the-problem)
+- [Our answer](#-our-answer)
+- [Features](#-features)
+- [What's new in v2](#-whats-new-in-v2)
+- [How it works](#%EF%B8%8F-how-it-works)
+- [The risk engine](#-the-risk-engine)
+- [Does it work? Validation on the 2022 floods](#-does-it-work-validation-on-the-2022-floods)
+- [Tech stack](#%EF%B8%8F-tech-stack)
+- [Run locally](#-run-locally)
+- [Deploy](#-deploy)
+- [Project structure](#-project-structure)
+- [Security and privacy](#-security-and-privacy)
+- [Honest limits](#%EF%B8%8F-honest-limits)
+- [Roadmap](#%EF%B8%8F-roadmap)
+- [FAQ](#-faq)
+- [Data, APIs and licences](#-data-apis-and-licences)
+- [License](#-license)
+- [Team and credits](#-team-and-credits)
+
+---
 
 ## 🚨 The problem
 
@@ -373,9 +398,16 @@ No. Open [floodsense-pk.vercel.app](https://floodsense-pk.vercel.app) in any pho
 
 ---
 
-## 👥 Team and credits
+## 📄 License
+
+FloodSense PK is released under the [MIT License](LICENSE). Data sources keep their own licences, listed in the table above.
+
+---
+
+## 👥 Team
 
 **FloodSense PK v2 was built by Syed Ruidar Ali Shah and Muhammad Anus Manan Raja.**
+
 
 <div align="center">
 
